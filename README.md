@@ -13,10 +13,9 @@ A Cloudflare Worker that pretends to be a badly secured server. Scanners and bot
 - Also handles bait inbound email and fakes a DNS-over-HTTPS endpoint.
 - Can run across multiple zones 
 
-## Setup
-
-Needs a D1 binding (`DB`). Config comes from env vars: zone name, Discord webhook(s), optional static canary tokens to seed into fake files, and some rate limit/tarpit knobs. Point your domain's catch-all route at it. A real status page domain can pass through untouched via `STATUS_HOST`.
-
 ## Why
 
 Scanners hit everything constantly. This wastes their time and tells you exactly who's probing and for what.
+Data is sent to Blacklist sites like AbuseIPDB,SANS Internet Storm Center,CrowdSec etc.
+
+This started as a fun project i am still learning js so forgive me for my spaghetti <3

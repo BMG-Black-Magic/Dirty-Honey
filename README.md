@@ -1,4 +1,4 @@
-# Dirty-Honey
+# Nullpot
 
 
 A Cloudflare Worker that pretends to be a badly secured server. Scanners and bots hit paths like `.env`, `.git/config`, `wp-login.php`, cloud metadata endpoints, Vault, Jenkins, etc. Instead of a 404, they get a convincing fake response.
